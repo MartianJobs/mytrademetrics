@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Build & compilation outputs
+build/
+dist/
+dist-server/
+coverage/
+*.tsbuildinfo
+
+# Local runtime & persisted sandbox billing database
+.data/
+
+# Environment variables (never commit real secrets)
+.env
+.env.*
+!.env.example
+
+# AI Studio / local workspace metadata
+.aistudio/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Logs & temporary files
+*.log
+*.tmp
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*

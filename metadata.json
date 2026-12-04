@@ -1,0 +1,6 @@
+{
+  "name": "MyTradeMetrics — Interactive Trading Journal",
+  "description": "MyTradeMetrics — Track Your Trades. Understand Your Edge. High-contrast dark-mode trading journal with performance analytics, interactive equity curves, trading calendar, psychology journal, and full trade execution ledger.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

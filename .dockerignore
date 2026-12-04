@@ -1,0 +1,15 @@
+node_modules
+dist
+dist-server
+coverage
+.data
+.env
+.env.*
+!.env.example
+.aistudio
+.git
+.github
+*.log
+*.tmp
+*.tsbuildinfo
+.DS_Store
